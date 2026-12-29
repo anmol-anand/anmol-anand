@@ -1,14 +1,15 @@
 # Anmol Anand [he/him]
 
-## Experience:
+Software engineer building large-scale distributed systems and ML pipelines. Driven by a love of math and algorithms.
 
-- ML Engineer for Compliance Surveillance Modeling @Goldman Sachs (1+ Year)
-- Search Engine Developer for Financial and E-communications datasets @Goldman Sachs (3 Years)
-- Automotive Vision Internship @Magna International (3 Semesters)
-- Graph Deep Learning Research and Open Source Contributions @[DIVE Lab](https://github.com/divelab/DIG)
-- Passionate About Math and Algorithms
+### Experience
 
-## Profiles:
+- **Goldman Sachs, Compliance Models Engineering** (2024 – present): distributed ML training, in-memory graph retrieval, and computational geometry algorithms (Spark, PySpark, MapReduce)
+- **Goldman Sachs, Search Engineering** (2019 – 2022): retrieval and ranking for a petabyte-scale, natural-language search engine (Java, Hadoop, HBase)
+- **Magna International, Data Scientist Intern** (2023 – 2024): web application for training and deploying computer vision models (PyTorch, React, Node.js)
+- **[DIVE Lab](https://github.com/divelab/DIG), Open Source Contributor** (2023): implemented [GraphAug](https://github.com/divelab/DIG/tree/dig-stable/dig/auggraph), a graph dataset augmentation method (PyTorch Geometric)
+
+### Profiles
 
 - LinkedIn: [linkedin.com/in/anmolaanand](https://www.linkedin.com/in/anmolaanand/)
-- Codeforces: [codeforces.com/profile/space-pirate](https://codeforces.com/profile/space-pirate)
+- Codeforces (Candidate Master, max rating 2008): [space-pirate](https://codeforces.com/profile/space-pirate)
